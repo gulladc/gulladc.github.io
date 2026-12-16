@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Gullatte, growth product manager</title>
+<meta name="description" content="David Gullatte is a growth and retention product manager (Fetch Rewards, Shipt) who builds his own products with AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F2F4F1;
+    --ink: #17233A;
+    --graphite: #566175;
+    --signal: #13795B;
+    --marker: #E2B23A;
+    --rule: #D3D9D2;
+    --sans: "Bricolage Grotesque", system-ui, sans-serif;
+    --serif: "Source Serif 4", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.125rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--ink); text-decoration-color: var(--marker); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+  a:hover { text-decoration-color: var(--signal); }
+  a:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+  h1, h2, h3 { font-family: var(--sans); line-height: 1.08; margin: 0; letter-spacing: -0.015em; }
+  h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 800; }
+  h3 { font-size: 1.3rem; font-weight: 700; letter-spacing: -0.005em; }
+  p { margin: 0 0 1em; }
+  .lede { color: var(--graphite); max-width: 36em; }
+  section { padding: 88px 0; border-top: 1px solid var(--rule); }
+  section > .wrap > h2 { margin-bottom: 14px; }
+
+  /* Hero */
+  .hero { padding: 64px 0 72px; border-top: 0; }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; }
+  .name { font-family: var(--sans); font-weight: 700; font-size: 1.1rem; margin-bottom: 40px; }
+  .name span { color: var(--graphite); font-weight: 500; }
+  .hero h1 { font-size: clamp(2.6rem, 5.6vw, 4.6rem); font-weight: 800; letter-spacing: -0.03em; line-height: 0.98; }
+  .hero .intro { margin-top: 26px; max-width: 30em; font-size: 1.2rem; }
+  .contact { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 30px; font-family: var(--sans); font-weight: 500; }
+  .curve { width: 100%; height: auto; overflow: visible; }
+  .curve .grid line { stroke: var(--rule); stroke-width: 1; }
+  .curve .axis { font-family: var(--sans); font-size: 13px; fill: var(--graphite); }
+  .curve .before { fill: none; stroke: #A9B1BD; stroke-width: 3; stroke-dasharray: 2 8; stroke-linecap: round; }
+  .curve .after { fill: none; stroke: var(--signal); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+  .curve .note { font-family: var(--sans); font-size: 15px; font-weight: 600; fill: var(--ink); }
+  .curve .note-sub { font-family: var(--serif); font-size: 14px; fill: var(--graphite); }
+  .curve .after-key { stroke: var(--signal); stroke-width: 5; stroke-linecap: round; }
+  .curve .dot { fill: var(--marker); stroke: var(--ink); stroke-width: 2; }
+  @media (prefers-reduced-motion: no-preference) {
+    .curve .after { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 2.2s cubic-bezier(.45,.05,.2,1) .3s forwards; }
+    .curve .late { opacity: 0; animation: show .5s ease 2.3s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes show { to { opacity: 1; } }
+  }
+
+  /* Results */
+  .results { margin: 36px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 56px; }
+  .results li { display: grid; grid-template-columns: 9.5rem 1fr; gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
+  .results .num { font-family: var(--sans); font-weight: 800; font-size: 1.75rem; letter-spacing: -0.02em; color: var(--signal); line-height: 1.1; }
+  .results .what { font-size: 1.02rem; }
+  .results .what strong { font-family: var(--sans); font-weight: 700; display: block; font-size: 1.05rem; }
+
+  /* Principles */
+  .principles { margin-top: 40px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 44px 64px; }
+  .principle h3 { margin-bottom: 10px; padding-left: 16px; border-left: 4px solid var(--marker); }
+  .principle p { margin: 0; color: #2A364C; }
+
+  /* Career */
+  .career { margin-top: 40px; display: grid; gap: 0; }
+  .job { display: grid; grid-template-columns: 11rem 1fr; gap: 28px; padding: 26px 0; border-bottom: 1px solid var(--rule); }
+  .job:first-child { border-top: 1px solid var(--rule); }
+  .when { font-family: var(--sans); font-weight: 500; color: var(--graphite); font-size: 1rem; padding-top: 3px; }
+  .job h3 span { font-weight: 500; color: var(--graphite); }
+  .job p { margin: 8px 0 0; max-width: 40em; }
+
+  /* Projects */
+  .projects { margin-top: 44px; display: grid; gap: 64px; }
+  .project { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .project.flip .shot { order: 2; }
+  .project.solo { grid-template-columns: 1fr; max-width: 46em; }
+  .shot { margin: 0; }
+  .shot img { display: block; width: 100%; height: auto; border-radius: 6px; }
+  .shot.phone { display: flex; justify-content: center; }
+  .shot.phone img { width: min(300px, 70%); border-radius: 22px; border: 6px solid var(--ink); }
+  .shot.pixel img { image-rendering: pixelated; border: 1px solid var(--ink); }
+  .project h3 { font-size: 1.55rem; margin-bottom: 12px; }
+  .built { font-family: var(--sans); font-size: 0.95rem; color: var(--graphite); margin-top: 14px; }
+
+  /* Ways of working */
+  .beliefs { margin: 36px 0 0; padding: 0; list-style: none; max-width: 46em; }
+  .beliefs li { padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  .beliefs li strong { font-family: var(--sans); font-weight: 700; }
+
+  footer { padding: 72px 0 90px; background: var(--ink); color: #E6EAF0; }
+  footer h2 { color: #fff; }
+  footer p { color: #B9C2CF; max-width: 34em; margin-top: 14px; }
+  footer a { color: #fff; }
+  footer .contact { margin-top: 24px; }
+
+  @media (max-width: 860px) {
+    .hero-grid, .project, .principles, .results { grid-template-columns: 1fr; }
+    .project.flip .shot { order: 0; }
+    .job { grid-template-columns: 1fr; gap: 4px; }
+    .results li { grid-template-columns: 7.5rem 1fr; }
+    section { padding: 64px 0; }
+    .hero { padding-top: 36px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="name">David Gullatte<br><span>Growth and retention product manager</span></div>
+    <div class="hero-grid">
+      <div>
+        <h1>I find where people stop coming back, and fix it.</h1>
+        <p class="intro">I'm a product manager focused on growth and retention, most recently founding the Growth &amp; Retention product org at Fetch Rewards and, before that, nearly a decade at Shipt. I work close to the data, I measure everything I ship, and I build my own products with AI.</p>
+        <div class="contact">
+          <a href="mailto:davidgullatte@gmail.com">davidgullatte@gmail.com</a>
+          <a href="https://www.linkedin.com/in/david-gullatte-13835223/">LinkedIn</a>
+          <a href="https://github.com/gulladc">GitHub</a>
+        </div>
+      </div>
+      <svg class="curve" viewBox="0 0 520 380" role="img" aria-labelledby="curve-title curve-desc">
+        <title id="curve-title">A retention curve</title>
+        <desc id="curve-desc">Two retention curves. The dotted one keeps falling toward zero. The green one levels off and turns back up as lapsed users return.</desc>
+        <g class="grid">
+          <line x1="40" y1="40" x2="40" y2="320"/><line x1="40" y1="320" x2="500" y2="320"/>
+          <line x1="40" y1="180" x2="500" y2="180" stroke-dasharray="3 6"/>
+        </g>
+        <text class="axis" x="40" y="344">Day 1</text>
+        <text class="axis" x="456" y="344">Day 90</text>
+        <text class="axis" x="-182" y="26" transform="rotate(-90)">Users still active</text>
+        <path class="before" d="M44 52 C 120 200, 220 270, 496 306"/>
+        <path class="after" d="M44 52 C 104 170, 168 206, 260 212 C 340 216, 420 196, 496 168"/>
+        <g class="late">
+          <circle class="dot" cx="260" cy="212" r="7"/>
+          <line x1="258" y1="62" x2="290" y2="62" class="after-key"/>
+          <text class="note" x="300" y="67">Levels off, then lapsed</text>
+          <text class="note" x="300" y="87">users come back</text>
+          <line x1="258" y1="118" x2="290" y2="118" class="before"/>
+          <text class="note-sub" x="300" y="123">The usual curve keeps falling</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section id="results">
+  <div class="wrap">
+    <h2>What moved</h2>
+    <p class="lede">A few results from the last several years, and where they came from.</p>
+    <ul class="results">
+      <li><span class="num">All-time highs</span><span class="what"><strong>New, current and resurrected user retention, and MAU</strong>Fetch Rewards, a ~14M MAU rewards app, after founding its Growth &amp; Retention org</span></li>
+      <li><span class="num">Triple-digit %</span><span class="what"><strong>Lift in new user activation and revenue per order</strong>Shipt's membership funnel, from landing page to first order</span></li>
+      <li><span class="num">$5.9M</span><span class="what"><strong>Saved in a single quarter</strong>17 fraud rules at Shipt, built with Fraud, Finance, Engineering and Operations</span></li>
+      <li><span class="num">60%+</span><span class="what"><strong>Fewer last-minute reschedules</strong>A reliability score that flags at-risk shoppers before customers feel it</span></li>
+      <li><span class="num">All-time high</span><span class="what"><strong>Shopper satisfaction</strong>Summit Seekers, Shipt's first rewards program for shoppers, taken from idea to launch</span></li>
+      <li><span class="num">3 people</span><span class="what"><strong>Worth of weekly manual work, automated</strong>An end-to-end shopper review pipeline at Shipt</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <h2>How I think about growth</h2>
+    <p class="lede">The beliefs behind those numbers.</p>
+    <div class="principles">
+      <div class="principle">
+        <h3>Retention is the growth strategy</h3>
+        <p>New users poured into a product that loses them is an expensive way to stand still. I start where people leave: the first session that doesn't lead to a second, the user who was active last month and isn't now. At Fetch, bringing lapsed and at-risk users back moved MAU as much as anything we did at the top of the funnel.</p>
+      </div>
+      <div class="principle">
+        <h3>A winning test is a starting point</h3>
+        <p>Most experiment wins get celebrated, written up and slowly forgotten. I'd rather turn them into systems. Fetch's incentives engine existed so every offer we proved worked for new, lapsed or at-risk users kept running automatically, for every user who entered that stage.</p>
+      </div>
+      <div class="principle">
+        <h3>Decide what failure looks like before launch</h3>
+        <p>I set the success metric and the guardrails before an experiment ships, so a flat result gets a decision instead of another week of waiting. Calling a failure early is how a team keeps its speed and its credibility.</p>
+      </div>
+      <div class="principle">
+        <h3>Do the job yourself</h3>
+        <p>I've completed more than 100 shops as a Shipt shopper. You learn things in a store aisle with a customer's list that no dashboard will show you, That's where I go first when a metric moves and nobody can explain why.</p>
+      </div>
+      <div class="principle">
+        <h3>Every marketplace has two customers</h3>
+        <p>A change that helps members lands on shoppers, and the reverse. I moved from the member side of Shipt to the shopper side on purpose, to see how decisions made for one group are felt by the other.</p>
+      </div>
+      <div class="principle">
+        <h3>Answer your own questions</h3>
+        <p>Data science teams always have more questions than people. I write my own SQL, build my own dashboards and size opportunities myself, so the analysts can work on the problems only they can solve.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Where I've done it</h2>
+    <div class="career">
+      <div class="job">
+        <div class="when">2025 – 2026</div>
+        <div><h3>Fetch Rewards <span>Staff Product Manager, Growth &amp; Retention</span></h3>
+        <p>Founded the company's first Growth &amp; Retention product org: three teams, the charter and the metrics. Built the personalized incentives engine and a gamified loyalty program, and was the company's top internal AI user every month it was tracked.</p></div>
+      </div>
+      <div class="job">
+        <div class="when">2023 – 2025</div>
+        <div><h3>Shipt <span>Principal Product Manager, Shopper Performance &amp; Fraud</span></h3>
+        <p>Fraud rules that saved $5.9M in a quarter, a reliability score that cut last-minute reschedules by more than 60%, and Summit Seekers, the first shopper rewards program.</p></div>
+      </div>
+      <div class="job">
+        <div class="when">2022 – 2023</div>
+        <div><h3>Shipt <span>Director of Operations Strategy</span></h3>
+        <p>Led the operations side of a new algorithmic system for offering orders to shoppers, through launch and a 12-metro expansion.</p></div>
+      </div>
+      <div class="job">
+        <div class="when">2018 – 2022</div>
+        <div><h3>Shipt <span>Group Product Manager, Growth</span></h3>
+        <p>Owned acquisition and activation for Shipt's paid membership across web and app, redesigned its pricing and packaging, and managed a team of up to five PMs and APMs.</p></div>
+      </div>
+      <div class="job">
+        <div class="when">2012 – 2018</div>
+        <div><h3>Command Alkon <span>Product Manager, B2B SaaS; earlier a technical writer</span></h3>
+        <p>Mobile ordering and delivery tracking for construction-materials producers and their customers. Writing the documentation first taught me to explain a complicated system in a sentence or two.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>What I build on the side</h2>
+    <p class="lede">I build my own products with AI coding agents. It keeps my judgment about what these tools can and can't do grounded in practice, and I hold their output to the same bar I'd hold my own.</p>
+    <div class="projects">
+      <article class="project">
+        <figure class="shot phone"><img src="assets/dinner-planner.jpg" alt="The Dinner Planner on a phone, showing dinner options and how much each saves"></figure>
+        <div>
+          <h3>Dinner Planner</h3>
+          <p>A live web app my family and friends use every week. It reads the week's Kroger sales, finds real recipes built around what's discounted, merges them into one shopping list and adds it to your Kroger cart in one tap.</p>
+          <p>Claude handles the fuzzy parts: cleaning up messy product names and finding recipes on the web. Plain code handles the prices, the math and the cart. A list costs about two cents to make.</p>
+          <p class="built">Python, SQLite, Kroger APIs, Claude API, Railway<br><a href="https://github.com/gulladc/meal-planner">See how it works</a></p>
+        </div>
+      </article>
+      <article class="project flip">
+        <figure class="shot pixel"><img src="assets/drowned-court.png" alt="Title screen of The Drowned Court: a flooded gothic throne room in pixel art"></figure>
+        <div>
+          <h3>The Drowned Court</h3>
+          <p>A gothic action roguelite where AI tools write all of the code and make all of the art. It's an experiment in finding exactly where today's tools hold up and where they break, run like a product: a design doc, versioned builds and outside playtesters.</p>
+          <p class="built">Godot, PixelLab, Claude<br><a href="https://github.com/gulladc/drowned-court">See the project</a></p>
+        </div>
+      </article>
+      <article class="project solo">
+        <div>
+          <h3>World of Warcraft add-ons</h3>
+          <p>Six add-ons for my own play, each starting from a specific annoyance: an auction house assistant fed by a small Python price service, a tool that ranks where to farm by gold per hour, a tank HUD for playing on a Steam Deck, and three smaller ones.</p>
+          <p class="built">Lua, Python, Claude<br><a href="https://github.com/gulladc/wow-forever-addons">See the add-ons</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="working">
+  <div class="wrap">
+    <h2>How I work</h2>
+    <ul class="beliefs">
+      <li><strong>Plain words beat clever ones.</strong> If a decision can't be explained in two sentences, it isn't ready.</li>
+      <li><strong>Prototype before you specify.</strong> A working draft answers questions faster than a long document.</li>
+      <li><strong>AI is a power tool, not a substitute for judgment.</strong> I use it every day and review everything it produces.</li>
+      <li><strong>Measure the result, not the activity.</strong> Shipping a feature is the start of the job, not the end of it.</li>
+      <li><strong>Build the team's habits, not just the roadmap.</strong> The experimentation culture outlasts any single test.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p>I'm looking for my next growth or product leadership role. If you're working on retention, activation or a two-sided marketplace, I'd like to hear about it.</p>
+    <div class="contact">
+      <a href="mailto:davidgullatte@gmail.com">davidgullatte@gmail.com</a>
+      <a href="https://www.linkedin.com/in/david-gullatte-13835223/">LinkedIn</a>
+      <a href="https://github.com/gulladc">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
